@@ -2,7 +2,7 @@
 
 **AEGIS-CUAS** is an offline-capable Counter-Unmanned Aerial System (C-UAS) detection, multi-object tracking, and threat-classification pipeline built on Ultralytics YOLO (`yolo26n`), OpenCV, and Streamlit.
 
-* **Interactive Tactical Console & Dossier (GitHub Pages):** [https://ekakaul.github.io/AegisCuas/](https://ekakaul.github.io/AegisCuas/)
+* **Interactive Tactical Console & Dossier (GitHub Pages):** [https://elukit.github.io/AegisCuas/](https://elukit.github.io/AegisCuas/)
 * **Current Release:** `v0.2.0-alpha` (`models/aegis_v0.2-alpha.pt`)
 
 ---
